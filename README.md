@@ -22,7 +22,7 @@
 | 프로젝트 | 설명 | 주요 역할 |
 | --- | --- | --- |
 | **[PeopleCore](https://github.com/beyond-sw-camp/be23-fin-2team-PeopleCore-be)** | 인사·결재·근태를 하나로 통합한 MSA 기반 B2B HR SaaS | · 마이크로서비스 분리 및 Gateway/Eureka 기반 아키텍처 설계<br>· 업무 효율화를 위한 AI Copilot 설계 (하이브리드 검색 · 민감도 기반 LLM 라우팅)<br>· 전자결재·휴가·근태 도메인 핵심 로직 구현<br>· 연차 배치·근태 자동마감 등 운영 자동화<br>· AWS 기반 백엔드·프론트 배포 |
-| **[Pocha On](https://github.com/beyond-sw-camp/be23-2nd-team2-Pocha_On-be)** | 실시간 테이블 주문·채팅을 통합한 B2B POS SaaS | · Kafka 이벤트 기반 실시간 주문 처리<br>· 비관적 락 기반 FIFO 재고 관리<br>· Toss Payments 결제·취소·환불 구현<br>· SSE + Redis Pub/Sub 실시간 알림<br>· WebSocket/STOMP 테이블 간 채팅 |
+| **[Pocha On](https://github.com/beyond-sw-camp/be23-2nd-team2-Pocha_On-be)** | 실시간 테이블 주문·채팅을 통합한 B2B POS SaaS | · Kafka 이벤트 기반 실시간 주문 처리<br>· 비관적 락 기반 재고 동시성 문제 해결<br>· Toss Payments 결제·취소·환불 구현<br>· SSE + Redis Pub/Sub 실시간 알림<br>· WebSocket/STOMP 테이블 간 채팅<br>· AWS EKS 기반 배포 전담 |
 
 > 📁 설계 의도와 트러블슈팅 과정은 **[포트폴리오](https://github.com/jmj010702/Portfolio)** 에 정리했습니다. <!-- TODO: 포트폴리오 레포 만들면 링크 확인 -->
 
