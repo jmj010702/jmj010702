@@ -12,21 +12,70 @@
 
 **Language & Backend**
 
-![](https://skillicons.dev/icons?i=java,python,spring,fastapi)
+<table>
+  <tr>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=java" width="44"/><br><sub>Java</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=python" width="44"/><br><sub>Python</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=spring" width="44"/><br><sub>Spring</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=fastapi" width="44"/><br><sub>FastAPI</sub></td>
+  </tr>
+</table>
+
+`Spring Kafka` `WebSocket/STOMP` `SSE`
 
 **Database & Messaging**
 
-![](https://skillicons.dev/icons?i=mysql,postgres,redis,kafka,elasticsearch)
+<table>
+  <tr>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=mysql" width="44"/><br><sub>MySQL</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=postgres" width="44"/><br><sub>PostgreSQL</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=redis" width="44"/><br><sub>Redis</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=kafka" width="44"/><br><sub>Kafka</sub></td>
+  </tr>
+</table>
+
+`Debezium CDC` `MinIO/S3`
+
+**AI & Search**
+
+<table>
+  <tr>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=elasticsearch" width="44"/><br><sub>Elasticsearch</sub></td>
+  </tr>
+</table>
+
+`Hybrid Search (BM25+kNN+RRF)` `Claude` `EXAONE/Ollama` `RAG` `pgvector/ChromaDB`
 
 **Infra & DevOps**
 
-![](https://skillicons.dev/icons?i=docker,kubernetes,aws,nginx,githubactions,prometheus,grafana)
+<table>
+  <tr>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=docker" width="44"/><br><sub>Docker</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=kubernetes" width="44"/><br><sub>Kubernetes</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=aws" width="44"/><br><sub>AWS</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=nginx" width="44"/><br><sub>Nginx</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=githubactions" width="44"/><br><sub>Actions</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=prometheus" width="44"/><br><sub>Prometheus</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=grafana" width="44"/><br><sub>Grafana</sub></td>
+  </tr>
+</table>
+
+`JMeter`
 
 **Frontend & Tools**
 
-![](https://skillicons.dev/icons?i=vue,react,ts,git,github,postman,figma,notion)
-
-`이 외에도` Spring Kafka · WebSocket/STOMP · SSE · Debezium CDC · MinIO/S3 · Hybrid Search(BM25+kNN+RRF) · Claude · EXAONE/Ollama · RAG · pgvector/ChromaDB · JMeter
+<table>
+  <tr>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=vue" width="44"/><br><sub>Vue.js</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=react" width="44"/><br><sub>React</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=ts" width="44"/><br><sub>TypeScript</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=git" width="44"/><br><sub>Git</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=github" width="44"/><br><sub>GitHub</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=postman" width="44"/><br><sub>Postman</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=figma" width="44"/><br><sub>Figma</sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=notion" width="44"/><br><sub>Notion</sub></td>
+  </tr>
+</table>
 
 ## Projects
 
