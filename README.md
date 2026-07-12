@@ -10,12 +10,19 @@
 ## Tech Stack
 
 **Language & Backend**
+
 ![](https://skillicons.dev/icons?i=java,spring,gradle)
+
 **Database & Search**
+
 ![](https://skillicons.dev/icons?i=mysql,redis,elasticsearch)
+
 **Infra & DevOps**
-![](https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,nginx)
+
+![](https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions)
+
 **Tools**
+
 ![](https://skillicons.dev/icons?i=git,github,postman,idea,notion)
 
 ## Projects
@@ -24,7 +31,8 @@
 | --- | --- | --- | --- |
 | **[PeopleCore](https://github.com/beyond-sw-camp/be23-fin-2team-PeopleCore-be)** | AI Copilot·하이브리드 검색을 갖춘 MSA 기반 SaaS 통합 인사 시스템 | (TODO: 담당 도메인/역할) | `Spring Boot` `Elasticsearch` `Kubernetes` `AWS EKS` |
 | **[Pocha On](https://github.com/beyond-sw-camp/be23-2nd-team2-Pocha_On-be)** | 실시간 주문·채팅을 지원하는 요식업 매장 운영 플랫폼 | (TODO: 담당 도메인/역할) | `Spring Boot` `WebSocket/STOMP` `Redis` `EKS` |
-| **[GymKKong](https://github.com/beyond-sw-camp/be23-1st-team1-GymKKong)** | 피트니스센터 통합 관리 플랫폼 | (TODO: 담당 도메인/역할) | `MySQL` |
+
+> 📁 설계 의도와 트러블슈팅 과정은 **[포트폴리오](https://github.com/jmj010702/Portfolio)** 에 정리했습니다. <!-- TODO: 포트폴리오 레포 만들면 링크 확인 -->
 
 ## Currently
 
