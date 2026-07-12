@@ -10,72 +10,12 @@
 
 ## Tech Stack
 
-**Language & Backend**
-
-<table>
-  <tr>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=java" width="44"/><br><sub>Java</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=python" width="44"/><br><sub>Python</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=spring" width="44"/><br><sub>Spring</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=fastapi" width="44"/><br><sub>FastAPI</sub></td>
-  </tr>
-</table>
-
-`Spring Kafka` `WebSocket/STOMP` `SSE`
-
-**Database & Messaging**
-
-<table>
-  <tr>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=mysql" width="44"/><br><sub>MySQL</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=postgres" width="44"/><br><sub>PostgreSQL</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=redis" width="44"/><br><sub>Redis</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=kafka" width="44"/><br><sub>Kafka</sub></td>
-  </tr>
-</table>
-
-`Debezium CDC` `MinIO/S3`
-
-**AI & Search**
-
-<table>
-  <tr>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=elasticsearch" width="44"/><br><sub>Elasticsearch</sub></td>
-  </tr>
-</table>
-
-`Hybrid Search (BM25+kNN+RRF)` `Claude` `EXAONE/Ollama` `RAG` `pgvector/ChromaDB`
-
-**Infra & DevOps**
-
-<table>
-  <tr>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=docker" width="44"/><br><sub>Docker</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=kubernetes" width="44"/><br><sub>Kubernetes</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=aws" width="44"/><br><sub>AWS</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=nginx" width="44"/><br><sub>Nginx</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=githubactions" width="44"/><br><sub>Actions</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=prometheus" width="44"/><br><sub>Prometheus</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=grafana" width="44"/><br><sub>Grafana</sub></td>
-  </tr>
-</table>
-
-`JMeter`
-
-**Frontend & Tools**
-
-<table>
-  <tr>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=vue" width="44"/><br><sub>Vue.js</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=react" width="44"/><br><sub>React</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=ts" width="44"/><br><sub>TypeScript</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=git" width="44"/><br><sub>Git</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=github" width="44"/><br><sub>GitHub</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=postman" width="44"/><br><sub>Postman</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=figma" width="44"/><br><sub>Figma</sub></td>
-    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=notion" width="44"/><br><sub>Notion</sub></td>
-  </tr>
-</table>
+| **Backend** | ![Java](https://img.shields.io/badge/Java_17-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-59666C?style=flat-square&logo=hibernate&logoColor=white) ![Spring Kafka](https://img.shields.io/badge/Spring_Kafka-6DB33F?style=flat-square&logo=spring&logoColor=white) ![WebSocket STOMP](https://img.shields.io/badge/WebSocket_STOMP-010101?style=flat-square&logo=socketdotio&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
+| --- | --- |
+| **Data & Messaging** | ![MySQL](https://img.shields.io/badge/MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis_7-FF4438?style=flat-square&logo=redis&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Debezium CDC](https://img.shields.io/badge/Debezium_CDC-4000BF?style=flat-square) ![MinIO S3](https://img.shields.io/badge/MinIO_%C2%B7_S3-C72E49?style=flat-square&logo=minio&logoColor=white) |
+| **AI & Search** | ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white) ![Hybrid Search](https://img.shields.io/badge/Hybrid_Search_BM25+kNN+RRF-005571?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![EXAONE](https://img.shields.io/badge/EXAONE_3.5_%C2%B7_Ollama-A50034?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-4B32C3?style=flat-square) ![pgvector ChromaDB](https://img.shields.io/badge/pgvector_%C2%B7_ChromaDB-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Infra & CI/CD** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes EKS](https://img.shields.io/badge/Kubernetes_EKS-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![nginx Ingress](https://img.shields.io/badge/nginx_Ingress-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white) |
+| **Frontend & Tools** | ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman Apidog](https://img.shields.io/badge/Postman_%C2%B7_Apidog-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 
 ## Projects
 
