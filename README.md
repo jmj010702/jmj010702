@@ -1,36 +1,39 @@
-# 정명진 · Myeongjin Jeong
+# 정명진 · Jeong Myoungjin
 
 **Backend Engineer**
 
 [Study Archive](https://github.com/jmj010702/STUDY) · [Email](mailto:bnm070289@gmail.com)
 
-> 안정적으로 동작하는 시스템을 설계하고, 근거 있는 트레이드오프로 판단합니다. <!-- TODO: 소개 문구 확정 -->
-> MSA·클라우드 네이티브 인프라, 실시간 서비스, LLM 기반 서비스 개발에 관심이 많습니다.
+> 대안을 비교하고 판단하는 백엔드 개발자입니다.
+> 단순히 사용하는 것을 넘어 왜 사용하는지 고민합니다.
+> MSA·실시간 서비스, LLM 기반 서비스 개발에 관심이 많습니다.
 
 ## Tech Stack
 
 **Language & Backend**
 
-![](https://skillicons.dev/icons?i=java,spring,gradle)
+![](https://skillicons.dev/icons?i=java,python,spring,fastapi)
 
-**Database & Search**
+**Database & Messaging**
 
-![](https://skillicons.dev/icons?i=mysql,redis,elasticsearch)
+![](https://skillicons.dev/icons?i=mysql,postgres,redis,kafka,elasticsearch)
 
 **Infra & DevOps**
 
-![](https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions)
+![](https://skillicons.dev/icons?i=docker,kubernetes,aws,nginx,githubactions,prometheus,grafana)
 
-**Tools**
+**Frontend & Tools**
 
-![](https://skillicons.dev/icons?i=git,github,postman,idea,notion)
+![](https://skillicons.dev/icons?i=vue,react,ts,git,github,postman,figma,notion)
+
+`이 외에도` Spring Kafka · WebSocket/STOMP · SSE · Debezium CDC · MinIO/S3 · Hybrid Search(BM25+kNN+RRF) · Claude · EXAONE/Ollama · RAG · pgvector/ChromaDB · JMeter
 
 ## Projects
 
 | 프로젝트 | 설명 | 주요 역할 | 기술 |
 | --- | --- | --- | --- |
-| **[PeopleCore](https://github.com/beyond-sw-camp/be23-fin-2team-PeopleCore-be)** | AI Copilot·하이브리드 검색을 갖춘 MSA 기반 SaaS 통합 인사 시스템 | (TODO: 담당 도메인/역할) | `Spring Boot` `Elasticsearch` `Kubernetes` `AWS EKS` |
-| **[Pocha On](https://github.com/beyond-sw-camp/be23-2nd-team2-Pocha_On-be)** | 실시간 주문·채팅을 지원하는 요식업 매장 운영 플랫폼 | (TODO: 담당 도메인/역할) | `Spring Boot` `WebSocket/STOMP` `Redis` `EKS` |
+| **[PeopleCore](https://github.com/beyond-sw-camp/be23-fin-2team-PeopleCore-be)** | 인사·결재·근태를 하나로 통합한 MSA 기반 B2B HR SaaS | 5개 마이크로서비스·Gateway/Eureka 아키텍처 설계, 하이브리드 검색·민감도 기반 LLM 라우팅 구조 설계, 전자결재·휴가·근태 도메인 구현, 운영 자동화 배치, AWS 배포 | `Spring Boot` `Kafka` `Elasticsearch` `Claude·EXAONE` `AWS EKS` |
+| **[Pocha On](https://github.com/beyond-sw-camp/be23-2nd-team2-Pocha_On-be)** | 실시간 테이블 주문·채팅을 통합한 B2B POS SaaS | Kafka 이벤트 기반 실시간 주문 처리, 비관적 락 기반 FIFO 재고 관리, Toss Payments 결제·취소·환불, SSE+Redis Pub/Sub 실시간 알림, 테이블 간 실시간 채팅 | `Spring Boot` `Kafka` `WebSocket/STOMP` `Redis` `AWS EKS` |
 
 > 📁 설계 의도와 트러블슈팅 과정은 **[포트폴리오](https://github.com/jmj010702/Portfolio)** 에 정리했습니다. <!-- TODO: 포트폴리오 레포 만들면 링크 확인 -->
 
